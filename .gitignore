@@ -28,3 +28,10 @@ examples/exp*
 .claude/
 *.wav
 *.jsonl
+voice_favorites.json
+voice_library/*.txt
+voice_library/*.mp3
+voice_library/*.m4a
+voice_library/*.flac
+voice_library/*.ogg
+voice_library/*.aac
